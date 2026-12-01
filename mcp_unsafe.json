@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "hwa-tools": {
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mdm.example.com:31116/twsd/mcp",
+        "--header",
+        "Authorization: Bearer ${AUTH_TOKEN}"
+      ],
+      "command": "npx",
+      "env": {
+        "AUTH_TOKEN": "your-api-key",
+        "NODE_TLS_REJECT_UNAUTHORIZED": "0"
+      }
+    }
+  }
+}
