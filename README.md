@@ -1,6 +1,6 @@
 # Workload Automation Agentic
 
-Agent Skills and an MCP (Model Context Protocol) server definition that let AI coding agents (e.g., GitHub Copilot) design, operate, monitor, and troubleshoot **Workload Automation** workloads through natural-language interaction.
+Agent Skills and an MCP (Model Context Protocol) server definition that let external AI agents (e.g. Claude, GitHub Copilot, Google Antigravity, IBM Bob) design, operate, monitor, and troubleshoot **Workload Automation** workloads through natural-language interaction.
 
 ## Overview
 
