@@ -1,6 +1,7 @@
 ---
 name: wa
 description: Operate, monitor, diagnose, and recover Workload Automation workloads, and design and edit their definitions, using the Workload Automation MCP tools. Use when querying jobs, job streams, workstations, or resources in the plan, troubleshooting failed or stuck jobs, reading job logs or JSON context, performing recovery actions (rerun, cancel, kill, confirm, release dependencies, adjust priorities), managing workstation limits and fences, submitting jobs, job streams, or catalog services, and when querying, creating, patching, replacing, or deleting definitions (folders, calendars, job definitions, job streams, workstations, resources, variable tables, credentials, ...) or looking up definition, query, and plugin JSON schemas.
+license: Apache-2.0
 ---
 
 # Workload Automation Tools Skill
